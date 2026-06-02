@@ -10,7 +10,7 @@ public class Feedback {
     @Id
     private String id;
 
-    private int rating;
+    private Integer rating;
     private String feedback;
     private String customer;
     private String product;
@@ -20,7 +20,7 @@ public class Feedback {
     public Feedback() {
     }
 
-    public Feedback(int rating, String feedback, String customer, String product, String vendor) {
+    public Feedback(Integer rating, String feedback, String customer, String product, String vendor) {
         this.rating = rating;
         this.feedback = feedback;
         this.customer = customer;
@@ -32,8 +32,8 @@ public class Feedback {
         return id;
     }
 
-    public int getRating() { return rating; }
-    public void setRating(int rating) { this.rating = rating; }
+    public Integer getRating() { return rating; }
+    public void setRating(Integer rating) { this.rating = rating; }
 
     public String getFeedback() { return feedback; }
     public void setFeedback(String feedback) { this.feedback = feedback; }
